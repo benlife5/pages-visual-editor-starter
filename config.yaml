@@ -5,6 +5,7 @@ buildConfiguration:
     requiredFiles:
       - package.json
       - package-lock.json
+      - scripts/patch-visual-editor.mjs
       - .npmrc
 livePreviewConfiguration:
   setupCommand: ":"
