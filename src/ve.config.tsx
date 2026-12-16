@@ -4,7 +4,6 @@ import { mainConfig } from "@yext/visual-editor";
 export const reproConfig: Config = {
   ...mainConfig,
   components: {
-    ...mainConfig.components,
     TestHeading: {
       label: "Test Heading",
       fields: { text: { type: "text", label: "Heading" } },
@@ -19,7 +18,6 @@ export const reproConfig: Config = {
     },
   },
   categories: {
-    ...mainConfig.categories,
     testComponents: { title: "Test Components", components: ["TestHeading", "TestText"] },
   },
 };
